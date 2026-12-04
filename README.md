@@ -64,8 +64,9 @@ The binary is signed with a Developer ID and notarized by Apple. Tachometer Plus
 
 ## Usage
 
-- Operate everything from the gauge icon in the menu bar: per-instrument visibility, Gather Gauges, Quick Reveal, peak-hold settings, window placement, lighting, symbols, and the System Monitor layout.
-- Right-click any instrument window for the same menu.
+- Operate everything from the gauge icon in the menu bar: per-instrument visibility, Gather Gauges, Quick Reveal, Power Saving Mode, peak-hold settings, window placement, lighting, symbols, and the System Monitor layout.
+- Right-click (or Control-click) the gauge icon for a menu with About Tachometer Plus, Launch at Login, Short Menu, and Quit Tachometer Plus. Turn on Short Menu to remove these items from the menu that opens when you click the icon, so they appear only in the right-click menu.
+- Right-click any instrument window for the gauge icon's menu (without About Tachometer Plus and Quit Tachometer Plus).
 - Drag an instrument to move it; positions are remembered per display.
 - Click the System Monitor to switch between the graph and the numeric readout.
 
